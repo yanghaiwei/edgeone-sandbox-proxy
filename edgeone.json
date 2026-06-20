@@ -1,0 +1,8 @@
+{
+  "agents": {
+    "framework": "none"
+  },
+  "sandbox": {
+    "timeout": 3600
+  }
+}

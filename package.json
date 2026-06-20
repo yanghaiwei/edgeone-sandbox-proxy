@@ -1,0 +1,11 @@
+{
+  "name": "edgeone-sandbox-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "edgeone makers dev",
+    "deploy": "edgeone makers deploy"
+  },
+  "devDependencies": {}
+}
